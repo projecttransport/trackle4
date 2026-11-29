@@ -9,7 +9,7 @@ class App {
 
   initialize() {
     if (navigator.share === undefined) {
-      document.getElementById("share").remove();
+      document.getElementById("share")?.remove();
     }
 
     this.initializePlaces();

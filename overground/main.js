@@ -10,7 +10,7 @@ class App {
   initialize() {
     if (navigator.share === undefined) {
       // Remove the share button if the browser doesn't support Web Share API
-      document.getElementById("share").remove();
+      document.getElementById("share")?.remove();
     }
 
     this.initializePlaces(); // Load the list of places

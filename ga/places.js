@@ -1,4 +1,4 @@
-// Update Maryland GPS coordinates
+// URGENT: Add Cambridge North
 
 const sourcePlaces = [
   {"name": "Acle", "pt": [52.6347061444, 1.5439384675]},
